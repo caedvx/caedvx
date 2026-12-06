@@ -72,7 +72,7 @@ Firefox extension. Every GeoGuessr NMPZ round you miss gets saved to a custom ma
 <summary><b>Desktop</b></summary>
 <br>
 
-Arch + Hyprland, themed by hand. Dotfiles live in [caedpuccin-plasma](https://github.com/caedvx/caedpuccin-plasma).
+Arch + Hyprland, themed by hand. Dotfiles live in [dotfiles](https://github.com/caedvx/dotfiles).
 
 </details>
 
