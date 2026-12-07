@@ -1,81 +1,29 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="CAEDVX — software from the product down to the physics" width="100%">
-</p>
+<p><a href="https://caedvx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="CAEDVX: software from the product down to the physics" width="100%"></picture></a></p>
 
 <p align="center">
-  <a href="https://caedvx.com"><b>caedvx.com</b></a>
-  &nbsp;·&nbsp;
+  <a href="https://caedvx.com">caedvx.com</a>&emsp;
+  <a href="https://www.linkedin.com/in/victoranyuru/">LinkedIn</a>&emsp;
+  <a href="https://caedvx.com/hyperion">Hyperion&nbsp;write-up</a>&emsp;
   <a href="https://odivm.com">ODIVM</a>
-  &nbsp;·&nbsp;
-  <a href="https://caedvx.com/hyperion">Hyperion</a>
 </p>
 
 <br>
 
-I build the whole stack, from the UI you touch down to the physics underneath it. Native C++ when it matters, the web when it ships faster, and Arch Linux under all of it.
+<p>I build the whole stack, from the interface you touch down to the physics underneath it.<br>Native C++ where it matters, the web where it ships faster.</p>
+
+## Building
+
+<p><a href="https://github.com/caedvx/Apollo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apollo-dark.svg"><img src="assets/card-apollo-light.svg" alt="Apollo: music player for Navidrome in C++23 and Qt 6" width="50%"></picture></a><a href="https://caedvx.com/hyperion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hyperion-dark.svg"><img src="assets/card-hyperion-light.svg" alt="Hyperion: fusion plasma Particle-In-Cell simulation" width="50%"></picture></a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sigillvm-dark.svg"><img src="assets/card-sigillvm-light.svg" alt="Sigillvm: end-to-end encrypted team chat" width="50%"></picture><a href="https://github.com/caedvx/geomisses"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-geomisses-dark.svg"><img src="assets/card-geomisses-light.svg" alt="GeoMisses: Firefox extension for GeoGuessr misses" width="50%"></picture></a></p>
+
+## Live
+
+<p><a href="https://homerow.caedvx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-homerow-dark.svg"><img src="assets/live-homerow-light.svg" alt="Home Row typing trainer" width="33.33%"></picture></a><a href="https://recap.caedvx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-recap-dark.svg"><img src="assets/live-recap-light.svg" alt="Recap listening recap" width="33.33%"></picture></a><a href="https://palaestra.caedvx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-palaestra-dark.svg"><img src="assets/live-palaestra-light.svg" alt="Palaestra Högskoleprovet trainer" width="33.33%"></picture></a></p>
+
+## Tools
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" alt="C++23, Qt 6, C#, TypeScript, Cloudflare, Arch + Hyprland" width="100%"></picture></p>
 
 <br>
 
-## ✦ In orbit
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Apollo](https://github.com/caedvx/Apollo)
-Music player for Navidrome. **C++23 / Qt 6**, no QML. Local-first with offline sync, word-by-word synced lyrics from a GPU aligner, and Auto DJ that learns your taste.
-
-</td>
-<td width="50%" valign="top">
-
-### Hyperion
-Fusion plasma simulation. **Particle-In-Cell** for tokamak and stellarator geometry. [Metis](https://github.com/caedvx/Metis) is the GPU particle playground it grows out of.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Sigillvm
-End-to-end encrypted team chat. All crypto runs client-side in **C++**. The server only ever sees ciphertext.
-
-</td>
-<td width="50%" valign="top">
-
-### [GeoMisses](https://github.com/caedvx/geomisses)
-Firefox extension. Every GeoGuessr NMPZ round you miss gets saved to a custom map so you can drill it later.
-
-</td>
-</tr>
-</table>
-
-## ✦ Live, go click
-
-| | |
-|---|---|
-| **[Home Row](https://homerow.caedvx.com)** | Typing trainer |
-| **[Recap](https://recap.caedvx.com)** | Wrapped-style recap for any ListenBrainz or Navidrome account |
-| **[Palaestra](https://palaestra.caedvx.com)** | Högskoleprovet trainer |
-
-## ✦ Tools
-
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B23-000?style=flat-square&logo=cplusplus&logoColor=f2f2f0" alt="C++23">
-  <img src="https://img.shields.io/badge/Qt_6-000?style=flat-square&logo=qt&logoColor=f2f2f0" alt="Qt 6">
-  <img src="https://img.shields.io/badge/C%23-000?style=flat-square&logo=dotnet&logoColor=f2f2f0" alt="C#">
-  <img src="https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=f2f2f0" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Cloudflare-000?style=flat-square&logo=cloudflare&logoColor=f2f2f0" alt="Cloudflare">
-  <img src="https://img.shields.io/badge/Arch_Linux-000?style=flat-square&logo=archlinux&logoColor=f2f2f0" alt="Arch Linux">
-</p>
-
-<details>
-<summary><b>Desktop</b></summary>
-<br>
-
-Arch + Hyprland in pure black and white, themed by hand. Grab the [dotfiles](https://github.com/caedvx/dotfiles).
-
-</details>
-
-<br>
-
-<p align="center"><sub><i>CAEDVX: conqueror of the heavens.</i></sub></p>
+<p align="center">CAEDVX, conqueror of the heavens.</p>
